@@ -1,0 +1,6 @@
+scenario,origin,DemandType,Model,Parameter,validation_MAE
+adjusted_asof,40,Lumpy,SES,0.29,13.8870855755
+adjusted_asof,40,Intermittent,SES,0.21,11.3760331786
+adjusted_asof,40,Insufficient_Data,SES,0.38,5.6472147102
+adjusted_asof,40,Erratic,SBA,0.26,35.9531425656
+adjusted_asof,40,Smooth,SES,0.23,54.8275491886
